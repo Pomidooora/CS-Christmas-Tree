@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>制作自己的圣诞树</title><link rel="stylesheet" href="../site.css"><script src="templates.js" defer></script><script src="maker.js" defer></script></head>
+<body>
+<header><strong>TEAM CHRISTMAS TREE</strong><a href="../index.html">回到下载页</a></header>
+<main>
+  <h1>制作自己的圣诞树</h1>
+  <p>照片和音乐在当前浏览器处理。导出的 HTML 内置素材，可以直接转发。</p>
+  <form class="form" id="maker">
+    <label class="field">队伍或活动名<input id="team" type="text" maxlength="36" value="我的队伍" required></label>
+    <label class="field">选择 1–15 张照片<input id="photos" type="file" accept="image/png,image/jpeg,image/webp,image/avif" multiple required><small>第一位是树尖。下面可以修改名字和顺序。</small></label>
+    <fieldset id="people" hidden><legend>名字和站位</legend><div id="roster"></div></fieldset>
+    <label class="field">海报图片（可选，显示在照片版）<input id="poster" type="file" accept="image/png,image/jpeg,image/webp,image/avif"></label>
+    <label class="field">背景音乐（可选）<input id="song" type="file" accept="audio/mpeg,audio/wav,audio/ogg,audio/mp4,audio/aac"><small>建议用短片段，最大 15 MB。</small></label>
+    <div class="actions"><button class="primary" id="orbit" name="orbit" type="submit" disabled>下载环绕版 HTML</button><button id="gallery" name="gallery" type="submit" disabled>下载照片版 HTML</button></div>
+    <p id="status" role="status" aria-live="polite"></p>
+  </form>
+</main>
+</body>
+</html>
