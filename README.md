@@ -9,6 +9,14 @@
 
 从 GitHub 下载压缩包后先解压，再在 Chrome、Edge 或 Safari 打开 HTML。音乐点 ▶ 播放。带 WebGL 人体模型的 FaZe 版本需要浏览器支持 WebGL。Falcons 环绕版是在 3D 空间中排列的写实肖像。GitHub 仓库中的 HTML 链接进入文件详情，启用 GitHub Pages 后可运行网页。
 
+## 新版整合
+
+[下载新版整合 ZIP](downloads/cs-christmas-studio.zip) · [整合页 HTML](studio/index.html)
+
+一个页面里切换 FaZe、Team Falcons 和 Team Spirit。可以切换 3D 半身模型与照片、拖动环绕、点人查看，并在树形和爱心之间切换。照片模式会移除 3D 画布。自定义入口支持 1–18 张照片，少于五张时自动适量重复补位，五张起每张用一次。自定义完成后可保存独立 HTML。
+
+若从 GitHub 下载 ZIP，请解压后用浏览器打开 `Christmas-Studio.html`。启用 GitHub Pages 时可从首页进入新版整合页。
+
 ## 自己做一版
 
 1. 打开 GitHub Pages 主页，点「打开制作器」。也可以下载仓库后，在浏览器打开 `maker/index.html`。
